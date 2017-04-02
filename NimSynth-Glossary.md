@@ -3,7 +3,7 @@
 # b
 # c
 ## Cable
-A connection between two modules that carries float-based values. Cables may carry either [Samples](sample) or [Events](event) but not both.
+A connection between two [Modules](module) that carries float-based values. Cables may carry either [Samples](sample) or [Events](event) but not both.
 # d
 # e
 # f
@@ -14,6 +14,12 @@ A connection between two modules that carries float-based values. Cables may car
 # k
 # l
 # m
+## Module
+The main components making up a (Patch)[patch]. Modules have the following properties:
+  - 0 or more (Sample)[sample] inputs
+  - 0 or more (Sample)[sample] outputs
+  - 0 or more (Parameters)
+  - 0 or more (Bindings)
 # n
 # o
 # p
@@ -21,7 +27,7 @@ A connection between two modules that carries float-based values. Cables may car
 # r
 # s
 ## Sample
-An individual [discretized](https://en.wikipedia.org/wiki/Discretization) value comprising a continuous [audio signal](https://en.wikipedia.org/wiki/Audio_signal). Samples represent the normalized [amplitude of a sound-wave](https://en.wikipedia.org/wiki/Amplitude) and are represented by float values ranging from -1.0 to 1.0. When Sample values are sent to a [Master](master) module, they are [converted to analog signals](https://en.wikipedia.org/wiki/Digital-to-analog_converter) which actuate the [diagphragm](https://en.wikipedia.org/wiki/Diaphragm_(acoustics)) of a [loudspeaker](https://en.wikipedia.org/wiki/Loudspeaker) to produce sound.
+An individual float value comprising a digial audio signal. Samples represent the normalized amplitude of a sound-wave and are represented by values ranging from -1.0 to 1.0. When Samples are sent to a [Master](master) module, they are converted to analog signals which actuate the diagphragm of a loudspeaker to produce sound.
 # t
 # u
 # v
