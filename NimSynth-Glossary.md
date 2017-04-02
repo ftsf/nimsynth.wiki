@@ -15,11 +15,11 @@ A connection between two [Modules](module) that carries float-based values. Cabl
 # l
 # m
 ## Module
-The main components making up a (Patch)[patch]. Modules have the following properties:
-  - 0 or more (Sample)[sample] inputs
-  - 0 or more (Sample)[sample] outputs
-  - 0 or more (Parameters)
-  - 0 or more (Bindings)
+The main components making up a [Patch](patch). Modules have the following properties:
+  - 0 or more [Sample](sample) inputs
+  - 0 or more [Sample](sample) outputs
+  - 0 or more [Parameters](parameter)
+  - 0 or more [Bindings](binding)
 # n
 # o
 # p
