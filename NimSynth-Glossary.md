@@ -3,7 +3,7 @@
 # b
 # c
 ## Cable
-A connection between two modules that carries a float-based Signal.
+A connection between two modules that carries a float-based [Signal](#Signal).
 # d
 # e
 # f
